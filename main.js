@@ -35,9 +35,12 @@ function theme(dark) {
         : "Use dark mode",
   );
 }
+const heroPhoto = document.querySelector("[data-alt-it]");
+const photoAlt = heroPhoto.alt;
 function translate(lang) {
   const it = lang === "it";
   document.documentElement.lang = lang;
+  heroPhoto.alt = it ? heroPhoto.dataset.altIt : photoAlt;
   const cv = document.querySelector(".cv");
   cv.href = it ? "Oraldo-Doci-CV-IT.pdf" : "Oraldo-Doci-CV-EN.pdf";
   cv.hreflang = lang;

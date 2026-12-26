@@ -13,3 +13,5 @@ Serve the repository root with `python -m http.server 8080` and open http://loca
 - The embedded contrast tool lives in `contrast.js`.
 
 GitHub Pages publishes the root of the master branch. Inter is distributed under the [SIL Open Font License](OFL.txt).
+
+Architecture photo by [David Salamanca](https://unsplash.com/photos/lUPL-4C8DLk), used under the [Unsplash License](https://unsplash.com/license).

@@ -647,3 +647,29 @@ output {
 .timeline p + p {
   margin-top: 12px;
 }
+
+.art.milan-photo {
+  background: none;
+  width: min(90%, 378px);
+  margin: 0 0 0 auto;
+}
+.milan-photo img {
+  height: auto;
+  border-radius: 22px;
+}
+.milan-photo figcaption {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-align: right;
+}
+.milan-photo figcaption a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 800px) {
+  .art.milan-photo {
+    width: min(100%, 350px);
+    margin: 28px auto 0;
+  }
+}
