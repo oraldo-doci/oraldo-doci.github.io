@@ -25,7 +25,7 @@
       name="description"
       content="Oraldo Doci, software engineer building accessible web applications with React and TypeScript."
     />
-    <link rel="stylesheet" href="style.css?v=cv1" />
+    <link rel="stylesheet" href="style.css?v=skills2" />
     <script defer src="main.js?v=cv1"></script>
     <script defer src="contrast.js"></script>
   </head>
@@ -129,20 +129,25 @@
         <div>
           <p>
             <span
-              data-it="Mi interessano i momenti in cui qualcosa può andare storto. Cosa succede se un link di accesso scade? Come fa chi usa uno screen reader a sapere se un’operazione è andata a buon fine?"
-              >I like working on the parts of an application that people notice
-              when something goes wrong. What happens when a sign-in link
-              expires? How does someone using a screen reader know an action
-              succeeded?</span
+              data-it="Sono un Software Engineer e vivo a Milano. Definisco i requisiti insieme ai clienti e agli analisti e seguo ogni funzionalità dallo sviluppo alla revisione del codice fino al rilascio."
+              >I’m a software engineer based in Milan. I work with clients and
+              business analysts to define what a feature needs to do, then take
+              it through implementation, code review and release.</span
             >
           </p>
           <p>
             <span
-              data-it="Tengo conto di questi casi durante lo sviluppo e verifico l’intero percorso. Per esempio, ho contribuito a creare test con Playwright che GitHub Actions esegue per verificare la procedura di adesione prima del merge."
-              >I design for those situations and test the full journey. For
-              example, I helped build Playwright tests that run in GitHub
-              Actions to check the onboarding process before changes are
-              merged.</span
+              data-it="Mi concentro sui momenti in cui le persone hanno bisogno di indicazioni chiare. Cosa succede se un link di accesso scade? Come fa chi usa uno screen reader a sapere se un’operazione è andata a buon fine?"
+              >I pay particular attention to moments when people need clear
+              feedback. What happens when a sign-in link expires? How does
+              someone using a screen reader know an action succeeded?</span
+            >
+          </p>
+          <p>
+            <span
+              data-it="L’albanese è la mia lingua madre. Lavoro in italiano e converso anche in inglese."
+              >Albanian is my first language. I work in Italian and speak
+              English conversationally.</span
             >
           </p>
         </div>
@@ -152,14 +157,22 @@
         <ol class="timeline">
           <li>
             <div class="when"><span data-it="Oggi">Today</span></div>
-            <h3><span data-it="Software Engineer">Software Engineer</span></h3>
+            <h3>Software Engineer, NTT DATA</h3>
             <p>
               <span
-                data-it="Lavoro a una dashboard composta da più applicazioni React. Ho migrato l’applicazione principale e tre microfrontend a React Router 7 e ho aggiunto un avviso per chi usa uno screen reader quando un account viene rimosso."
-                >I work on a dashboard built from multiple React applications. I
-                migrated the host and three micro-frontends to React Router 7
-                and added screen reader feedback so users hear when an account
-                is removed.</span
+                data-it="Ho migrato una dashboard e tre microfrontend a React Router 7 e aggiunto avvisi per gli screen reader durante il caricamento e alla rimozione di un utente. Ho anche contribuito ad automatizzare i test di adesione con Playwright e GitHub Actions."
+                >I migrated a dashboard and three micro-frontends to React
+                Router 7 and added screen reader announcements for loading
+                states and user removal. I also helped automate onboarding tests
+                with Playwright and GitHub Actions.</span
+              >
+            </p>
+            <p>
+              <span
+                data-it="Uso GitHub Copilot in modalità agente per risalire alla causa dei bug nei componenti React, fare refactoring del codice TypeScript, preparare test e rivedere le pull request."
+                >I use GitHub Copilot in agent mode to trace bugs across React
+                components, refactor TypeScript, draft tests and review pull
+                requests.</span
               >
             </p>
           </li>
@@ -172,10 +185,11 @@
             </h3>
             <p>
               <span
-                data-it="Ho integrato lo storico delle transazioni in un portale per la gestione dei bonus e ho scritto test per le schermate di dettaglio. In un’altra applicazione ho gestito i casi di link di accesso scaduti e profili non disponibili."
-                >I connected transaction histories to a benefits portal and
-                wrote tests for the details people see. On a separate app, I
-                handled expired sign-in links and missing profiles.</span
+                data-it="Ho sviluppato le schermate delle transazioni per un portale dedicato ai bonus e le ho testate con Jest e React Testing Library. Ho anche gestito i link scaduti e i profili mancanti in un servizio di disconnessione da remoto."
+                >I built transaction views for a benefits portal and tested them
+                with Jest and React Testing Library. I also worked on a remote
+                sign-out service, handling expired links and missing
+                profiles.</span
               >
             </p>
           </li>
@@ -197,6 +211,23 @@
               >
             </p>
           </li>
+          <li>
+            <div class="when">
+              <span data-it="Gennaio 2021">January 2021</span>
+            </div>
+            <h3>Talent Garden Digital Skills Academy</h3>
+            <p>
+              <span
+                data-it="Ho completato CodeMaster, un corso di JavaScript di 12 settimane."
+                >I completed CodeMaster, a 12-week JavaScript course.</span
+              >
+              <a
+                class="under"
+                href="https://certificates.talentgarden.com/f7501f93-caa7-4e91-9116-2981564f9852#acc.TrC2Skdv"
+                ><span data-it="Vedi certificato">View certificate</span></a
+              >
+            </p>
+          </li>
         </ol>
       </section>
       <section class="split" id="skills">
@@ -206,34 +237,65 @@
         <dl>
           <div>
             <dt><span data-it="Frontend">Frontend</span></dt>
-            <dd>React, TypeScript, JavaScript, Next.js</dd>
+            <dd>React, TypeScript, JavaScript, Next.js, Redux Toolkit</dd>
+          </div>
+          <div>
+            <dt><span data-it="Interfacce e design">UI and design</span></dt>
+            <dd>
+              HTML5, CSS3, Sass, Material UI, Bootstrap, Figma,
+              <span data-it="design responsive">responsive design</span>
+            </dd>
           </div>
           <div>
             <dt><span data-it="Architettura">Architecture</span></dt>
-            <dd>Micro-frontends, Module Federation, Redux Toolkit</dd>
+            <dd>
+              <span
+                data-it="Microfrontend, Module Federation, Vite, API REST, MongoDB"
+                >Micro-frontends, Module Federation, Vite, REST APIs,
+                MongoDB</span
+              >
+            </dd>
+          </div>
+          <div>
+            <dt><span data-it="Accessibilità">Accessibility</span></dt>
+            <dd>
+              <span
+                data-it="WCAG 2.2, HTML semantico, supporto per screen reader"
+                >WCAG 2.2, semantic HTML, screen reader support</span
+              >
+            </dd>
           </div>
           <div>
             <dt><span data-it="Test">Testing</span></dt>
             <dd>
-              Playwright,
-              <span data-it="test end-to-end, test unitari"
-                >end-to-end testing, unit testing</span
+              Jest, React Testing Library, Playwright, Cucumber,
+              <span data-it="test unitari ed end-to-end"
+                >unit and end-to-end testing</span
               >
             </dd>
           </div>
           <div>
             <dt>
-              <span data-it="Strumenti di sviluppo">Development tools</span>
+              <span data-it="Sviluppo assistito dall’AI"
+                >AI-assisted development</span
+              >
             </dt>
-            <dd>Git, Vite, GitHub Actions, CI/CD</dd>
+            <dd>
+              GitHub Copilot, <span data-it="modalità agente">agent mode</span>
+            </dd>
           </div>
           <div>
-            <dt><span data-it="Sviluppo web">Web development</span></dt>
+            <dt><span data-it="Cloud e CI/CD">Cloud and CI/CD</span></dt>
             <dd>
-              <span
-                data-it="API REST, accessibilità, supporto per screen reader"
-                >REST APIs, accessibility, screen reader support</span
-              >
+              Azure, Azure DevOps, Docker, Kubernetes, GitHub Actions, GitLab
+              CI/CD
+            </dd>
+          </div>
+          <div>
+            <dt><span data-it="Collaborazione">Collaboration</span></dt>
+            <dd>
+              Git, Jira, Confluence, Agile/Scrum,
+              <span data-it="revisione del codice">code review</span>
             </dd>
           </div>
         </dl>

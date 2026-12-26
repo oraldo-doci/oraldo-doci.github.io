@@ -643,3 +643,7 @@ output {
     grid-template-columns: 1fr;
   }
 }
+
+.timeline p + p {
+  margin-top: 12px;
+}
