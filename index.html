@@ -1,12 +1,488 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Novels review</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://oraldo-doci.github.io/" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Oraldo Doci — Software Engineer" />
+    <meta property="og:url" content="https://oraldo-doci.github.io/" />
+    <meta
+      property="og:description"
+      content="Explore my work in React, TypeScript, accessibility and automated testing."
+    />
+    <meta
+      property="og:image"
+      content="https://oraldo-doci.github.io/knot.png"
+    />
+    <meta
+      property="og:image:alt"
+      content="An orange knot with a ridged surface"
+    />
+    <title>Oraldo Doci — Software Engineer</title>
+    <meta
+      name="description"
+      content="Oraldo Doci, software engineer building accessible web applications with React and TypeScript."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+    <script defer src="contrast.js"></script>
+  </head>
+  <body id="top">
+    <svg style="position: absolute; width: 0; height: 0" aria-hidden="true">
+      <defs>
+        <symbol id="gh" viewBox="0 0 24 24">
+          <path
+            d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.1.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.06-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.72 1.26 3.38.96.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.11-.12-.29-.52-1.47.11-3.07 0 0 .98-.31 3.19 1.19a11 11 0 0 1 5.81 0c2.21-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.07.74.81 1.19 1.84 1.19 3.11 0 4.46-2.71 5.44-5.3 5.73.42.36.79 1.07.79 2.16v3.18c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7"
+          />
+        </symbol>
+        <symbol id="in" viewBox="0 0 24 24">
+          <path
+            fill-rule="evenodd"
+            d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M4 9v11h3V9zm1.5-5a1.8 1.8 0 1 0 .01 3.6A1.8 1.8 0 0 0 5.5 4M10 9v11h3v-6c0-3.2 4-3.5 4 0v6h3v-6.7c0-5.4-5.2-5.2-7-2.9V9z"
+          />
+        </symbol>
+      </defs>
+    </svg>
+    <header>
+      <a class="brand" href="#top" aria-label="Oraldo Doci home"
+        >OD<span>.</span></a
+      >
+      <nav>
+        <a href="#about"><span data-it="Chi sono">About</span></a
+        ><a href="#experience"><span data-it="Esperienza">Experience</span></a
+        ><a href="#skills"><span data-it="Competenze">Skills</span></a
+        ><a href="#work"><span data-it="Progetti">Work</span></a
+        ><a href="#contact"><span data-it="Contatti">Contact</span></a>
+      </nav>
+      <div class="controls">
+        <div class="locale" role="group" aria-label="Language">
+          <button lang="en" aria-label="English">EN</button
+          ><button lang="it" aria-label="Italiano">IT</button>
+        </div>
+        <button id="mode" aria-label="Toggle dark mode">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
+            <path d="M21 13A9 9 0 1 1 11 3a7.5 7.5 0 0 0 10 10Z" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <div class="role">
+            <b>&lt;/&gt;</b>
+            <span lang="en" style="color: inherit">Software Engineer</span>
+          </div>
+          <h1>Oraldo Doci<span>.</span></h1>
+          <p>
+            <span
+              data-it="Sviluppo applicazioni web dal 2021. Sono specializzato in React e TypeScript, con particolare attenzione all’accessibilità e ai test automatici."
+              >I’ve been building web applications since 2021. I specialize in
+              React and TypeScript, with a focus on accessibility and automated
+              testing.</span
+            >
+          </p>
+          <div class="actions">
+            <a class="button" href="#work"
+              ><span data-it="Vedi i progetti">View work</span></a
+            >
+            <a href="https://github.com/OraldoDoci" aria-label="Work GitHub"
+              ><svg><use href="#gh" /></svg
+            ></a>
+            <a
+              href="https://it.linkedin.com/in/oraldo-doci"
+              aria-label="LinkedIn"
+              ><svg><use href="#in" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="art">
+          <img
+            src="knot.png"
+            alt=""
+            width="1500"
+            height="1350"
+            style="height: auto"
+          />
+        </div>
+      </section>
+      <section id="about">
+        <h2><span data-it="Chi sono">About me</span><span>.</span></h2>
+        <div>
+          <p>
+            <span
+              data-it="Mi interessano i momenti in cui qualcosa può andare storto. Cosa succede se un link di accesso scade? Come fa chi usa uno screen reader a sapere se un’operazione è andata a buon fine?"
+              >I like working on the parts of an application that people notice
+              when something goes wrong. What happens when a sign-in link
+              expires? How does someone using a screen reader know an action
+              succeeded?</span
+            >
+          </p>
+          <p>
+            <span
+              data-it="Tengo conto di questi casi durante lo sviluppo e verifico l’intero percorso. Per esempio, ho contribuito a creare test con Playwright che GitHub Actions esegue per verificare la procedura di adesione prima del merge."
+              >I design for those situations and test the full journey. For
+              example, I helped build Playwright tests that run in GitHub
+              Actions to check the onboarding process before changes are
+              merged.</span
+            >
+          </p>
+        </div>
+      </section>
+      <section class="split" id="experience">
+        <h2><span data-it="Esperienza">Experience</span><span>.</span></h2>
+        <ol class="timeline">
+          <li>
+            <div class="when"><span data-it="Oggi">Today</span></div>
+            <h3><span data-it="Software Engineer">Software Engineer</span></h3>
+            <p>
+              <span
+                data-it="Lavoro a una dashboard composta da più applicazioni React. Ho migrato l’applicazione principale e tre microfrontend a React Router 7 e ho aggiunto un avviso per chi usa uno screen reader quando un account viene rimosso."
+                >I work on a dashboard built from multiple React applications. I
+                migrated the host and three micro-frontends to React Router 7
+                and added screen reader feedback so users hear when an account
+                is removed.</span
+              >
+            </p>
+          </li>
+          <li>
+            <div class="when"><span data-it="2023">2023</span></div>
+            <h3>
+              <span data-it="Transazioni e identità digitale"
+                >Transactions and identity</span
+              >
+            </h3>
+            <p>
+              <span
+                data-it="Ho integrato lo storico delle transazioni in un portale per la gestione dei bonus e ho scritto test per le schermate di dettaglio. In un’altra applicazione ho gestito i casi di link di accesso scaduti e profili non disponibili."
+                >I connected transaction histories to a benefits portal and
+                wrote tests for the details people see. On a separate app, I
+                handled expired sign-in links and missing profiles.</span
+              >
+            </p>
+          </li>
+          <li>
+            <div class="when">
+              <span data-it="Ottobre 2021">October 2021</span>
+            </div>
+            <h3>
+              <span data-it="Richieste di prestito multicanale"
+                >Omnichannel loan applications</span
+              >
+            </h3>
+            <p>
+              <span
+                data-it="Ho contribuito a sviluppare il percorso per richiedere un prestito tramite un’app bancaria multicanale. Ho iniziato durante uno stage di sei mesi e ho continuato a lavorare sullo stesso progetto dopo l’assunzione."
+                >I helped build the loan application process for an omnichannel
+                banking app. I joined the project as an intern and continued
+                working on it after the company hired me six months later.</span
+              >
+            </p>
+          </li>
+        </ol>
+      </section>
+      <section class="split" id="skills">
+        <h2>
+          <span data-it="Competenze">Technical skills</span><span>.</span>
+        </h2>
+        <dl>
+          <div>
+            <dt><span data-it="Frontend">Frontend</span></dt>
+            <dd>React, TypeScript, JavaScript, Next.js</dd>
+          </div>
+          <div>
+            <dt><span data-it="Architettura">Architecture</span></dt>
+            <dd>Micro-frontends, Module Federation, Redux Toolkit</dd>
+          </div>
+          <div>
+            <dt><span data-it="Test">Testing</span></dt>
+            <dd>
+              Playwright,
+              <span data-it="test end-to-end, test unitari"
+                >end-to-end testing, unit testing</span
+              >
+            </dd>
+          </div>
+          <div>
+            <dt>
+              <span data-it="Strumenti di sviluppo">Development tools</span>
+            </dt>
+            <dd>Git, Vite, GitHub Actions, CI/CD</dd>
+          </div>
+          <div>
+            <dt><span data-it="Sviluppo web">Web development</span></dt>
+            <dd>
+              <span
+                data-it="API REST, accessibilità, supporto per screen reader"
+                >REST APIs, accessibility, screen reader support</span
+              >
+            </dd>
+          </div>
+        </dl>
+      </section>
+      <section id="work">
+        <div class="heading">
+          <h2>
+            <span data-it="Progetti selezionati">Selected work</span
+            ><span>.</span>
+          </h2>
+          <a href="https://github.com/OraldoDoci"
+            ><svg><use href="#gh" /></svg
+            ><span data-it="GitHub professionale">Work GitHub</span></a
+          >
+        </div>
+        <div id="projects">
+          <article class="project">
+            <div class="cover blue" aria-hidden="true">
+              <div class="tile">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                >
+                  <rect x="3" y="3" width="7" height="9" rx="1" />
+                  <rect x="14" y="3" width="7" height="5" rx="1" />
+                  <rect x="3" y="16" width="7" height="5" rx="1" />
+                  <rect x="14" y="12" width="7" height="9" rx="1" />
+                </svg>
+              </div>
+            </div>
+            <small
+              >React · TypeScript ·
+              <span data-it="Accessibilità">Accessibility</span></small
+            >
+            <h3>
+              <span data-it="Gestione degli accessi ai servizi"
+                >Service access dashboard</span
+              >
+            </h3>
+            <p>
+              <span
+                data-it="Gli utenti possono passare da un ente all’altro e accedere ai servizi attivi per ciascuno. Gli amministratori possono aggiungere utenti, organizzarli in gruppi e assegnare ruoli per ogni servizio."
+                >Teams can switch between organizations and open the services
+                available to each one. Administrators can add users, organize
+                them into groups and assign roles for each service.</span
+              >
+            </p>
+            <a
+              class="repo"
+              href="https://github.com/pagopa/selfcare-dashboard-frontend"
+              ><svg><use href="#gh" /></svg
+              ><span data-it="Vedi repository su GitHub"
+                >View repository on GitHub</span
+              ></a
+            >
+          </article>
+          <article class="project">
+            <div class="cover purple" aria-hidden="true">
+              <div class="tile">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                >
+                  <rect x="2" y="4" width="20" height="16" rx="3" />
+                  <path d="M2 9h20M6 15h5" />
+                </svg>
+              </div>
+            </div>
+            <small
+              >React · API ·
+              <span data-it="Test automatici">Automated testing</span></small
+            >
+            <h3>
+              <span data-it="Gestione di bonus e incentivi"
+                >Benefit program management</span
+              >
+            </h3>
+            <p>
+              <span
+                data-it="Gli enti possono creare iniziative di welfare, stabilire il budget e definire i requisiti per ottenere un bonus. Una volta avviata l’iniziativa, gli operatori possono consultare le transazioni e monitorare i rimborsi."
+                >Organizations can launch benefit programs, set budgets and
+                decide who qualifies. Once a program is running, staff can
+                review transactions and track reimbursements.</span
+              >
+            </p>
+            <a
+              class="repo"
+              href="https://github.com/pagopa/idpay-portal-welfare-frontend"
+              ><svg><use href="#gh" /></svg
+              ><span data-it="Vedi repository su GitHub"
+                >View repository on GitHub</span
+              ></a
+            >
+          </article>
+          <article class="project">
+            <div class="cover orange" aria-hidden="true">
+              <div class="tile">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                >
+                  <circle cx="12" cy="8" r="4" />
+                  <path d="M4 21v-1a8 5 0 0 1 16 0v1" />
+                </svg>
+              </div>
+            </div>
+            <small>Next.js · Redux Toolkit · API</small>
+            <h3>
+              <span data-it="Disconnessione da remoto"
+                >Remote app sign-out</span
+              >
+            </h3>
+            <p>
+              <span
+                data-it="In caso di furto o smarrimento del telefono, l’utente può accedere al portale da un altro dispositivo e chiudere la sessione attiva sull’app. In questo modo protegge i propri dati personali."
+                >If a phone is lost or stolen, its owner can use a web browser
+                on another device to sign out of the mobile app. This ends the
+                active session and protects the personal data in the app.</span
+              >
+            </p>
+            <a class="repo" href="https://github.com/pagopa/io-web-profile"
+              ><svg><use href="#gh" /></svg
+              ><span data-it="Vedi repository su GitHub"
+                >View repository on GitHub</span
+              ></a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section id="lab">
+        <div class="heading">
+          <h2>
+            <span data-it="Progetto personale">Personal project</span
+            ><span>.</span>
+          </h2>
+          <a class="under" href="https://oraldo-doci.github.io/contrast-kit/"
+            ><span data-it="Apri Contrast Kit">Open Contrast Kit</span></a
+          >
+        </div>
+        <div class="lab-grid">
+          <div>
+            <h3>
+              <span data-it="Verifica del contrasto"
+                >Color contrast checker</span
+              >
+            </h3>
+            <p>
+              <span
+                data-it="Prova una combinazione di colori per testo e sfondo. Verifica il contrasto secondo le WCAG 2.2 e regola il colore del testo per raggiungere il livello AA per il testo normale."
+                >Try a text and background color together. Check the contrast
+                against WCAG 2.2 and adjust the text color to meet AA for normal
+                text.</span
+              >
+            </p>
+            <div class="colors">
+              <div>
+                <label id="fgLabel" for="fgHex"
+                  ><span data-it="Testo">Text</span></label
+                >
+                <div class="field">
+                  <input
+                    type="color"
+                    id="fg"
+                    value="#C9582B"
+                    aria-labelledby="fgLabel"
+                  /><input
+                    id="fgHex"
+                    aria-labelledby="fgLabel"
+                    type="text"
+                    spellcheck="false"
+                    maxlength="7"
+                    value="#C9582B"
+                  />
+                </div>
+              </div>
+              <div>
+                <label id="bgLabel" for="bgHex"
+                  ><span data-it="Sfondo">Background</span></label
+                >
+                <div class="field">
+                  <input
+                    type="color"
+                    id="bg"
+                    value="#FFF4E7"
+                    aria-labelledby="bgLabel"
+                  /><input
+                    id="bgHex"
+                    aria-labelledby="bgLabel"
+                    type="text"
+                    spellcheck="false"
+                    maxlength="7"
+                    value="#FFF4E7"
+                  />
+                </div>
+              </div>
+            </div>
+            <p id="error" role="alert" hidden>
+              <span data-it="Inserisci un colore esadecimale come #102030."
+                >Enter a hex color such as #102030.</span
+              >
+            </p>
+            <div class="tools">
+              <button id="fix">
+                <span data-it="Adatta per AA">Adjust for AA</span></button
+              ><button id="swap"><span data-it="Inverti">Swap</span></button
+              ><button id="reset">
+                <span data-it="Ripristina">Reset</span>
+              </button>
+            </div>
+          </div>
+          <div>
+            <div id="sample">
+              <strong>Aa</strong>
+              <div>
+                <span data-it="I dettagli contano.">The details matter.</span>
+              </div>
+            </div>
+            <div class="scores" aria-live="polite">
+              <div>
+                <span data-it="Contrasto">Contrast</span
+                ><output id="ratio"></output>
+              </div>
+              <div>
+                AA · <span data-it="Normale">Normal</span
+                ><output id="normal"></output>
+              </div>
+              <div>
+                AA · <span data-it="Grande">Large</span
+                ><output id="large"></output>
+              </div>
+              <div>
+                AAA · <span data-it="Normale">Normal</span
+                ><output id="aaa"></output>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <h2><span data-it="Contattami">Get in touch</span><span>.</span></h2>
+        <a class="button" href="https://it.linkedin.com/in/oraldo-doci"
+          ><svg><use href="#in" /></svg
+          ><span data-it="Scrivimi su LinkedIn">Message me on LinkedIn</span></a
+        >
+      </section>
+    </main>
+    <footer>
+      © Oraldo Doci<a href="#top"
+        ><span data-it="Torna su">Back to top</span></a
+      >
+    </footer>
+  </body>
 </html>
