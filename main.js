@@ -38,6 +38,9 @@ function theme(dark) {
 function translate(lang) {
   const it = lang === "it";
   document.documentElement.lang = lang;
+  const cv = document.querySelector(".cv");
+  cv.href = it ? "Oraldo-Doci-CV-IT.pdf" : "Oraldo-Doci-CV-EN.pdf";
+  cv.hreflang = lang;
   meta.content = it
     ? "Oraldo Doci, Software Engineer. Sviluppo applicazioni web accessibili con React e TypeScript."
     : englishMeta;
